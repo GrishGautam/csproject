@@ -1,0 +1,10 @@
+apple
+board
+chair
+drive
+water
+sound
+light
+plant
+smart
+brick
